@@ -2,6 +2,9 @@
 
 I build small research and developer tools in Python and JavaScript.
 
+<!-- OSS-CONTRIBUTIONS:START -->
+<!-- OSS-CONTRIBUTIONS:END -->
+
 ### Paper Radar
 
 **[Paper Radar](https://github.com/Eliot5566/JEV-Paper-Radar)** turns plain-English
