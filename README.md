@@ -5,16 +5,16 @@ I build small research and developer tools in Python and JavaScript.
 <!-- OSS-CONTRIBUTIONS:START -->
 ### Open source contributions
 
-**102 merged pull requests** in **40 external projects**, with 54 more in review. Updated 2026-12-15.
+**103 merged pull requests** in **40 external projects**, with 53 more in review. Updated 2026-12-16.
 
 | | Project | Merged | Stars | Latest merged PR |
 |---|---|---:|---:|---|
 | <img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" alt="NVIDIA"> | [NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | 28 | 26 | [#802](https://github.com/NVIDIA/cudaq-pulse/pull/802) Name the kernel operation for play, delay, barrier, acquire and measure |
-| <img src="https://github.com/open-telemetry.png?size=40" width="20" height="20" alt="open-telemetry"> | [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) | 10 | 162 | [#1834](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1834) Report unsupported components |
-| <img src="https://github.com/open-telemetry.png?size=40" width="20" height="20" alt="open-telemetry"> | [open-telemetry/opentelemetry-java](https://github.com/open-telemetry/opentelemetry-java) | 1 | 2,492 | [#9071](https://github.com/open-telemetry/opentelemetry-java/pull/9071) Keep the TraceState of an invalid parent when sampling a root span |
+| <img src="https://github.com/open-telemetry.png?size=40" width="20" height="20" alt="open-telemetry"> | [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) | 11 | 162 | [#1833](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1833) Exporter list |
+| <img src="https://github.com/open-telemetry.png?size=40" width="20" height="20" alt="open-telemetry"> | [open-telemetry/opentelemetry-java](https://github.com/open-telemetry/opentelemetry-java) | 1 | 2,493 | [#9071](https://github.com/open-telemetry/opentelemetry-java/pull/9071) Keep the TraceState of an invalid parent when sampling a root span |
 | <img src="https://github.com/pydata.png?size=40" width="20" height="20" alt="pydata"> | [pydata/sparse](https://github.com/pydata/sparse) | 3 | 669 | [#1032](https://github.com/pydata/sparse/pull/1032) fix: handle non-positive orders in diff |
-| <img src="https://github.com/SQLMesh.png?size=40" width="20" height="20" alt="SQLMesh"> | [SQLMesh/sqlmesh](https://github.com/SQLMesh/sqlmesh) | 1 | 3,381 | [#6215](https://github.com/SQLMesh/sqlmesh/pull/6215) fix: start the snapshot cache TTL after the fetch completes |
-| <img src="https://github.com/jupytext.png?size=40" width="20" height="20" alt="jupytext"> | [jupytext/jupytext](https://github.com/jupytext/jupytext) | 1 | 7,289 | [#1688](https://github.com/jupytext/jupytext/pull/1688) Keep the metadata of a leading YAML raw cell when syncing |
+| <img src="https://github.com/SQLMesh.png?size=40" width="20" height="20" alt="SQLMesh"> | [SQLMesh/sqlmesh](https://github.com/SQLMesh/sqlmesh) | 1 | 3,383 | [#6215](https://github.com/SQLMesh/sqlmesh/pull/6215) fix: start the snapshot cache TTL after the fetch completes |
+| <img src="https://github.com/jupytext.png?size=40" width="20" height="20" alt="jupytext"> | [jupytext/jupytext](https://github.com/jupytext/jupytext) | 1 | 7,290 | [#1688](https://github.com/jupytext/jupytext/pull/1688) Keep the metadata of a leading YAML raw cell when syncing |
 | <img src="https://github.com/tortoise.png?size=40" width="20" height="20" alt="tortoise"> | [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm) | 1 | 5,649 | [#2421](https://github.com/tortoise/tortoise-orm/pull/2421) fix: type values_list(flat=True) as scalar values |
 | <img src="https://github.com/strictdoc-project.png?size=40" width="20" height="20" alt="strictdoc-project"> | [strictdoc-project/strictdoc](https://github.com/strictdoc-project/strictdoc) | 9 | 495 | [#3531](https://github.com/strictdoc-project/strictdoc/pull/3531) fix(html2pdf): name the footer page placeholder after the footer |
 
