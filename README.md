@@ -5,16 +5,16 @@ I build small research and developer tools in Python and JavaScript.
 <!-- OSS-CONTRIBUTIONS:START -->
 ### Open source contributions
 
-**108 merged pull requests** in **39 external projects**, with 48 more in review. Updated 2026-12-22.
+**109 merged pull requests** in **40 external projects**, with 47 more in review. Updated 2026-12-23.
 
 | | Project | Merged | Stars | Latest merged PR |
 |---|---|---:|---:|---|
-| <img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" alt="NVIDIA"> | [NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | 28 | 28 | [#802](https://github.com/NVIDIA/cudaq-pulse/pull/802) Name the kernel operation for play, delay, barrier, acquire and measure |
+| <img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" alt="NVIDIA"> | [NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | 28 | 30 | [#802](https://github.com/NVIDIA/cudaq-pulse/pull/802) Name the kernel operation for play, delay, barrier, acquire and measure |
 | <img src="https://github.com/open-telemetry.png?size=40" width="20" height="20" alt="open-telemetry"> | [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) | 11 | 169 | [#1833](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1833) Exporter list |
-| <img src="https://github.com/open-telemetry.png?size=40" width="20" height="20" alt="open-telemetry"> | [open-telemetry/opentelemetry-java](https://github.com/open-telemetry/opentelemetry-java) | 1 | 2,496 | [#9071](https://github.com/open-telemetry/opentelemetry-java/pull/9071) Keep the TraceState of an invalid parent when sampling a root span |
+| <img src="https://github.com/open-telemetry.png?size=40" width="20" height="20" alt="open-telemetry"> | [open-telemetry/opentelemetry-java](https://github.com/open-telemetry/opentelemetry-java) | 1 | 2,497 | [#9071](https://github.com/open-telemetry/opentelemetry-java/pull/9071) Keep the TraceState of an invalid parent when sampling a root span |
 | <img src="https://github.com/pydata.png?size=40" width="20" height="20" alt="pydata"> | [pydata/sparse](https://github.com/pydata/sparse) | 3 | 670 | [#1032](https://github.com/pydata/sparse/pull/1032) fix: handle non-positive orders in diff |
-| <img src="https://github.com/SQLMesh.png?size=40" width="20" height="20" alt="SQLMesh"> | [SQLMesh/sqlmesh](https://github.com/SQLMesh/sqlmesh) | 2 | 3,394 | [#6350](https://github.com/SQLMesh/sqlmesh/pull/6350) fix(mssql): report transaction support only when autocommit is off |
-| <img src="https://github.com/jupytext.png?size=40" width="20" height="20" alt="jupytext"> | [jupytext/jupytext](https://github.com/jupytext/jupytext) | 1 | 7,290 | [#1688](https://github.com/jupytext/jupytext/pull/1688) Keep the metadata of a leading YAML raw cell when syncing |
+| <img src="https://github.com/SQLMesh.png?size=40" width="20" height="20" alt="SQLMesh"> | [SQLMesh/sqlmesh](https://github.com/SQLMesh/sqlmesh) | 2 | 3,395 | [#6350](https://github.com/SQLMesh/sqlmesh/pull/6350) fix(mssql): report transaction support only when autocommit is off |
+| <img src="https://github.com/jupytext.png?size=40" width="20" height="20" alt="jupytext"> | [jupytext/jupytext](https://github.com/jupytext/jupytext) | 1 | 7,291 | [#1688](https://github.com/jupytext/jupytext/pull/1688) Keep the metadata of a leading YAML raw cell when syncing |
 | <img src="https://github.com/tortoise.png?size=40" width="20" height="20" alt="tortoise"> | [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm) | 1 | 5,649 | [#2421](https://github.com/tortoise/tortoise-orm/pull/2421) fix: type values_list(flat=True) as scalar values |
 | <img src="https://github.com/strictdoc-project.png?size=40" width="20" height="20" alt="strictdoc-project"> | [strictdoc-project/strictdoc](https://github.com/strictdoc-project/strictdoc) | 11 | 504 | [#3581](https://github.com/strictdoc-project/strictdoc/pull/3581) fix(markdown): do not start a field inside an HTML block or a fence |
 
